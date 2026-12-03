@@ -10,7 +10,8 @@ Selection rule (per fund, per block):
   3. latest portfolio as-of date
   4. tie on date -> factsheet, then Bloomberg, then FT
   5. nothing complete -> latest incomplete, labelled
-Alquity's own funds use their Bloomberg holdings regardless (internal data).
+Top 10 always uses FT when FT has the fund (Alquity included); other sources only as fallback.
+Countries / Sectors: Alquity's own funds use their Bloomberg holdings regardless (internal data).
 
 Staleness is measured against the snapshot date: > STALE_WARN_MONTHS shows a warning,
 > STALE_SUPPRESS_MONTHS is suppressed with a note. FT's Top 10 carries no portfolio date, so it
@@ -133,7 +134,11 @@ def name_key(name: str) -> str:
     s = re.sub(r"[^A-Za-z0-9 ]", " ", s).lower()
     toks = s.split()
     k = " ".join(toks[:2])
-    return _ALIAS.get(toks[0] if toks else "", _ALIAS.get(k, k))
+    # whole-key alias first; a one-word alias ('hdfc', 'tsmc') only when the name IS that one word,
+    # otherwise 'HDFC LIFE INSURA' would become 'hdfc bank'
+    if k in _ALIAS:
+        return _ALIAS[k]
+    return _ALIAS.get(toks[0], k) if len(toks) == 1 else k
 
 
 def norm_country(c: str) -> str:
@@ -279,10 +284,14 @@ def bloomberg_candidates(db_path: str, snapshot_id: int, peer_set: str, unmapped
     dates = dict(zip(peers.fund_name, peers.holdings_date))
     isins = dict(zip(peers.fund_name, peers.fund_isin))
     isin_to_ft = _ft_names_by_isin(db_path)
+    ft_here = set(load_ft_snapshot_data(db_path, snapshot_id, peer_set=peer_set).get("fund_name", []))
     out = []
     for bbg_fund, g in df.groupby("fund_name"):
-        # bridge Bloomberg -> FT name: by ISIN (recorded at scrape time) first, then the manual map
-        fund = isin_to_ft.get((isins.get(bbg_fund) or "").upper()) or BBG_TO_FT_NAME.get(bbg_fund)
+        # bridge Bloomberg -> FT name: by ISIN (recorded at scrape time) first, then the manual map.
+        # Prefer whichever name has FT data in THIS snapshot: the ISIN table holds the latest FT name,
+        # so after FT renames a fund (Stewart -> First State, Nov 2026) older snapshots still use the old one.
+        names = [n for n in (isin_to_ft.get((isins.get(bbg_fund) or "").upper()), BBG_TO_FT_NAME.get(bbg_fund)) if n]
+        fund = next((n for n in names if n in ft_here), names[0] if names else None)
         if not fund:
             if unmapped is not None:
                 unmapped.append(bbg_fund)
@@ -348,7 +357,12 @@ def select(fund: str, block: str, cands: list, snapshot_date: str, accept_stale:
         return Selection(fund, block, None, "no candidates from any source", ["no_candidates"], cands)
     is_alq = any(c.is_alquity for c in cands)
     pool = [c for c in cands if c.valid]
-    if is_alq and any(c.source == "internal" for c in pool):
+    if block == "Top 10" and any(c.source == "ft" for c in pool):
+        # Top 10 always comes from FT when FT has it (Alquity included): Bloomberg holdings can miss
+        # lines (Nov 2026: the template's security-type filter dropped HDFC Bank's ADR) and factsheets
+        # lag. Other sources are only used when FT has nothing for the fund.
+        pool = [c for c in pool if c.source == "ft"]
+    elif is_alq and any(c.source == "internal" for c in pool):
         pool = [c for c in pool if c.source == "internal"]
     for c in cands:
         if not c.valid:

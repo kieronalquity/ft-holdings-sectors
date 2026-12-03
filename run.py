@@ -15,6 +15,8 @@ from bloomberg_loader import (
 )
 from factsheets import fetch_all_factsheets, attach_factsheet_data
 from source_select import run_summary
+import data_checks
+import reference_data
 
 
 def _previous_snapshot_id(db_path: str, snapshot_id: int):
@@ -49,6 +51,7 @@ def _factsheets_and_summary(config: dict, db_path: str, sid: int, step: str) -> 
     summary = run_summary(db_path, sid, peer_sets, config, _previous_snapshot_id(db_path, sid))
     out_dir = Path(config.get("report", {}).get("output_dir", "output"))
     out_dir.mkdir(exist_ok=True)
+    summary += "\n" + data_checks.format_checks(*data_checks.run_checks(db_path, sid, out_dir))
     path = out_dir / f"run_summary_snapshot_{sid}.txt"
     path.write_text(summary, encoding="utf-8")
     # console: questions and notices only; the full per-fund source table is in the file
@@ -89,6 +92,14 @@ def main():
                              "(no Bloomberg ingest, no FT scrape)")
     parser.add_argument("--summary", action="store_true",
                         help="Print the Top 10 tab source-selection summary for the latest snapshot without fetching anything")
+    parser.add_argument("--checks", action="store_true",
+                        help="Print the data checks (coverage, missing master data, ADRs, Alquity vs FT) for the latest snapshot")
+    parser.add_argument("--apply-overrides", action="store_true",
+                        help="Apply master_overrides.csv to the latest Bloomberg snapshot (no re-ingest), then print the checks")
+    parser.add_argument("--verify-sheet", action="store_true",
+                        help="Write output/verify_master_overrides.xlsx (BDP formulas) for the quarterly Bloomberg check")
+    parser.add_argument("--verify-import", type=str, default=None, metavar="XLSX",
+                        help="Read the refreshed + saved verify sheet back into master_overrides.csv")
     parser.add_argument("--label", type=str, default=None, help="Override the snapshot label")
     parser.add_argument("--import-history", type=str, default=None, help="Import historical FT data from HTML file")
     parser.add_argument("--config", default="config.yaml", help="Path to config file (default: config.yaml)")
@@ -96,7 +107,8 @@ def main():
 
     # If no flags are set, do scrape + report (legacy behaviour)
     if (not args.scrape and not args.report and not args.ft_only and not args.factsheets and not args.summary
-            and not args.import_history and args.update is None):
+            and not args.import_history and args.update is None and not args.checks and not args.apply_overrides
+            and not args.verify_sheet and not args.verify_import):
         args.scrape = True
         args.report = True
 
@@ -110,6 +122,34 @@ def main():
     db_path = config.get("database", {}).get("path", "data/holdings_sectors.db")
 
     init_db(db_path)
+    out_dir = Path(config.get("report", {}).get("output_dir", "output"))
+
+    if args.verify_sheet:
+        path = out_dir / "verify_master_overrides.xlsx"
+        n = reference_data.write_verify_sheet(path)
+        print(f"Wrote {path} ({n} tickers). Open it on the Bloomberg terminal, let it refresh, save, then run:\n"
+              f"  python run.py --verify-import \"{path}\"")
+        return
+    if args.verify_import:
+        r = reference_data.import_verify_sheet(Path(args.verify_import))
+        print(f"confirmed {r['confirmed']}, corrected {r['corrected']}, not found on Bloomberg {r['unresolved']}")
+        for t, diff in r["changes"]:
+            print(f"  {t}: " + "; ".join(f"{f}: {old!r} -> {new!r}" for f, old, new in diff))
+        print("master_overrides.csv updated. Run python run.py --apply-overrides to refresh the latest snapshot.")
+        return
+    if args.checks or args.apply_overrides:
+        import sqlite3
+        sid = get_latest_bloomberg_snapshot_id(db_path)
+        if args.apply_overrides:
+            conn = sqlite3.connect(db_path)
+            try:
+                r = reference_data.apply_master_overrides(conn, sid)
+                conn.commit()
+            finally:
+                conn.close()
+            print(f"snapshot id={sid}: {r['inserted']} master rows added, {r['filled']} filled from master_overrides.csv")
+        print(data_checks.format_checks(*data_checks.run_checks(db_path, sid, out_dir)))
+        return
 
     if args.update is not None:
         from datetime import datetime as _dt
@@ -132,7 +172,9 @@ def main():
             return
         sid = result["snapshot_id"]
         print(f"  snapshot id={sid}: {result['num_funds']} funds, "
-              f"{result['num_holdings']} holdings, {result['num_master_rows']} master rows"
+              f"{result['num_holdings']} holdings, {result['num_master_rows']} master rows, "
+              f"{result['num_overrides_applied']} filled from master_overrides.csv, "
+              f"{len(result['mappings'])} ADR/GDR lines mapped to local"
               + (f", errors: {result['errors']}" if result["errors"] else ""))
 
         print(f"\n[2/3] Scraping FT for {len(config.get('funds', []))} funds...")

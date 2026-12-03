@@ -21,6 +21,11 @@ failing that, by `FT_TO_BBG_NAME` in `bloomberg_loader.py`.
 
 ## The rule (per fund, per block)
 
+**Top 10 block: FT always wins when FT has the fund (Alquity included).** Since Dec 2026, after
+Bloomberg's holdings dropped HDFC Bank's ADR. The rule below only applies to Top 10 when FT has
+nothing for that fund (e.g. Veritas falls back to its factsheet). Countries and Sectors use the
+rule as written.
+
 1. Drop candidates that fail **validation** (parser read garbage: weights outside 0-100, name
    fragments, or fewer than 6 of 10 Top 10 names matching last run's parse of the same source).
 2. Prefer **complete** candidates. Top 10 is complete with 10 names (or the fund's full holding
@@ -47,6 +52,13 @@ validation and completeness results, so you can always see what lost and why.
   `output/run_summary_snapshot_<id>.txt`.
 - `python run.py --factsheets` refetches factsheets into the latest snapshot and reprints the summary.
 - `python run.py --summary` reprints the summary without fetching anything.
+
+The run also prints **DATA CHECKS** (`data_checks.py`): fund weights not summing to ~100%, held
+tickers with no master data, ADRs/GDRs not in `adr_map.csv`, and FT top-10 names missing from
+Alquity's own Bloomberg holdings. Missing master data is filled in `master_overrides.csv`, then
+`python run.py --apply-overrides` patches the latest snapshot; `--checks` reprints the checks.
+What Bloomberg must provide, and the quarterly check of the overrides, is in
+[BLOOMBERG_TEMPLATE.md](BLOOMBERG_TEMPLATE.md).
 
 A factsheet that fails to fetch keeps its last good rows (carried forward with their original
 date) so it simply ages out; the run summary reports the failure.

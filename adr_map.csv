@@ -1,0 +1,97 @@
+ticker,local_ticker,kind,note
+HDB US Equity,HDFCB IN Equity,ADR,HDFC Bank
+IBN US Equity,ICICIBC IN Equity,ADR,ICICI Bank
+INFY US Equity,INFO IN Equity,ADR,Infosys
+WIT US Equity,WPRO IN Equity,ADR,Wipro
+RDY US Equity,DRRD IN Equity,ADR,Dr Reddy's
+AZRE US Equity,,primary,Azure Power (delisted)
+RIGD LI Equity,RELIANCE IN Equity,GDR,Reliance Industries
+SBID LI Equity,SBIN IN Equity,GDR,State Bank of India
+LTOD LI Equity,LT IN Equity,GDR,Larsen & Toubro
+AXSD LI Equity,AXSB IN Equity,GDR,Axis Bank
+MHID LI Equity,MM IN Equity,GDR,Mahindra & Mahindra
+KMBD LI Equity,KMB IN Equity,GDR,Kotak Mahindra Bank
+TSM US Equity,2330 TT Equity,ADR,TSMC
+UMC US Equity,2303 TT Equity,ADR,United Microelectronics
+ASX US Equity,3711 TT Equity,ADR,ASE Technology
+CHT US Equity,2412 TT Equity,ADR,Chunghwa Telecom
+SMSN LI Equity,005930 KS Equity,GDR,Samsung Electronics (common GDR)
+SMSD LI Equity,005935 KS Equity,GDR,Samsung Electronics (pref GDR)
+KB US Equity,105560 KS Equity,ADR,KB Financial
+SHG US Equity,055550 KS Equity,ADR,Shinhan Financial
+WF US Equity,316140 KS Equity,ADR,Woori Financial
+PKX US Equity,005490 KS Equity,ADR,POSCO Holdings
+KEP US Equity,015760 KS Equity,ADR,Korea Electric Power
+SKM US Equity,017670 KS Equity,ADR,SK Telecom
+BABA US Equity,9988 HK Equity,ADR,Alibaba
+BIDU US Equity,9888 HK Equity,ADR,Baidu
+JD US Equity,9618 HK Equity,ADR,JD.com
+NTES US Equity,9999 HK Equity,ADR,NetEase
+TCOM US Equity,9961 HK Equity,ADR,Trip.com
+BEKE US Equity,2423 HK Equity,ADR,KE Holdings
+LI US Equity,2015 HK Equity,ADR,Li Auto
+NIO US Equity,9866 HK Equity,ADR,NIO
+XPEV US Equity,9868 HK Equity,ADR,XPeng
+BILI US Equity,9626 HK Equity,ADR,Bilibili
+ZTO US Equity,2057 HK Equity,ADR,ZTO Express
+HTHT US Equity,1179 HK Equity,ADR,H World
+TME US Equity,1698 HK Equity,ADR,Tencent Music
+ZLAB US Equity,9688 HK Equity,ADR,Zai Lab
+ONC US Equity,6160 HK Equity,ADR,BeOne Medicines (BeiGene)
+YMM US Equity,,primary,Full Truck Alliance (US only)
+VIPS US Equity,,primary,Vipshop (US only)
+TAL US Equity,,primary,TAL Education (US only)
+EDU US Equity,9901 HK Equity,ADR,New Oriental
+PDD US Equity,,primary,PDD Holdings (US only)
+YUMC US Equity,9987 HK Equity,primary,Yum China - NYSE primary; HK line is fungible
+LEGN US Equity,,primary,Legend Biotech (US only)
+SE US Equity,,ADR,Sea Ltd (no local line)
+GRAB US Equity,,primary,Grab Holdings (US only)
+KARO US Equity,,primary,Karooooo (US primary)
+MMYT US Equity,,primary,MakeMyTrip (US only)
+EXLS US Equity,,primary,ExlService (US)
+CTSH US Equity,,primary,Cognizant (US)
+EPAM US Equity,,primary,EPAM Systems (US)
+GLOB US Equity,,primary,Globant (US)
+SIFY US Equity,,ADR,Sify Technologies (no local line)
+ITUB US Equity,ITUB4 BZ Equity,ADR,Itau Unibanco (pref)
+BBD US Equity,BBDC4 BZ Equity,ADR,Bradesco (pref)
+VALE US Equity,VALE3 BZ Equity,ADR,Vale
+PBR US Equity,PETR3 BZ Equity,ADR,Petrobras (common)
+PBR/A US Equity,PETR4 BZ Equity,ADR,Petrobras (pref)
+ABEV US Equity,ABEV3 BZ Equity,ADR,Ambev
+SBS US Equity,SBSP3 BZ Equity,ADR,Sabesp
+EBR US Equity,ELET3 BZ Equity,ADR,Eletrobras
+GGB US Equity,GGBR4 BZ Equity,ADR,Gerdau
+SUZ US Equity,SUZB3 BZ Equity,ADR,Suzano
+NU US Equity,,primary,Nu Holdings (US only)
+MELI US Equity,,primary,MercadoLibre (US)
+STNE US Equity,,primary,StoneCo (US only)
+PAGS US Equity,,primary,PagSeguro (US only)
+XP US Equity,,primary,XP Inc (US only)
+INTR US Equity,,primary,Inter & Co (US primary)
+AFYA US Equity,,primary,Afya (US only)
+AUNA US Equity,,primary,Auna (US only)
+BAP US Equity,,primary,Credicorp (NYSE primary)
+CPA US Equity,,primary,Copa Holdings (US only)
+TIGO US Equity,,primary,Millicom (US primary)
+LAUR US Equity,,primary,Laureate Education (US)
+TBBB US Equity,,primary,BBB Foods (US only)
+PSMT US Equity,,primary,PriceSmart (US)
+FMX US Equity,FEMSAUBD MM Equity,ADR,FEMSA
+AMX US Equity,AMXB MM Equity,ADR,America Movil
+ASR US Equity,ASURB MM Equity,ADR,ASUR
+OMAB US Equity,OMAB MM Equity,ADR,OMA
+PAC US Equity,GAPB MM Equity,ADR,GAP
+SQM US Equity,SQM/B CI Equity,ADR,SQM (B shares)
+BSAC US Equity,BSANTANDER CI Equity,ADR,Banco Santander Chile
+CIB US Equity,,ADR,Grupo Cibest / Bancolombia (verify local line)
+GFI US Equity,GFI SJ Equity,ADR,Gold Fields
+AU US Equity,ANG SJ Equity,primary,AngloGold Ashanti - NYSE primary since 2023; JSE line fungible
+SBSW US Equity,SSW SJ Equity,ADR,Sibanye-Stillwater
+HMY US Equity,HAR SJ Equity,ADR,Harmony Gold
+NPSNY US Equity,NPN SJ Equity,ADR,Naspers
+TTE US Equity,TTE FP Equity,ADR,TotalEnergies
+CSIQ US Equity,,primary,Canadian Solar (US primary)
+SBLK US Equity,,primary,Star Bulk Carriers (US primary)
+SIND US Equity,,primary,Sinda Ltd (NYSE only)

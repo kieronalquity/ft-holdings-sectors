@@ -10,6 +10,7 @@ import openpyxl
 import pandas as pd
 
 from exchange_country_map import get_country_from_exchange, get_country_from_bbg_code
+import reference_data
 
 logger = logging.getLogger(__name__)
 
@@ -113,6 +114,8 @@ def init_bbg_db(db_path: str) -> None:
         if ft_cols and "peer_set" not in ft_cols:
             conn.execute("ALTER TABLE ft_snapshot_data ADD COLUMN peer_set TEXT NOT NULL DEFAULT ''")
             conn.execute("ALTER TABLE ft_snapshot_data ADD COLUMN is_alquity INTEGER NOT NULL DEFAULT 0")
+        # Migrate: orig_ticker on holdings (ADR -> local mapping), source/security_typ/adr_undl on master
+        reference_data._ensure_columns(conn)
         conn.commit()
     finally:
         conn.close()
@@ -173,6 +176,14 @@ def ingest_bloomberg_excel(file_path: str, db_path: str, replace: bool = False,
         no_bbg_isins = _parse_no_bbg_holdings(wb)
         peer_rows, errors = _parse_peer_sheets(wb, snapshot_id, no_bbg_isins)
 
+        # Master data first: ADR -> local mapping needs to know which tickers have master data
+        master_rows, master_extra = _parse_master_data(wb["master_data"], snapshot_id)
+        adr_map = reference_data.load_adr_map()
+        overrides = reference_data.load_overrides()
+        adr_undl = {t: x["adr_undl"] for t, x in master_extra.items() if x.get("adr_undl")}
+        known = {r[1] for r in master_rows if r[2]} | set(overrides)
+        mappings = []
+
         # Match fund names to sheet names and parse holdings
         sheet_names = wb.sheetnames
         holdings_rows = []
@@ -183,9 +194,15 @@ def ingest_bloomberg_excel(file_path: str, db_path: str, replace: bool = False,
             if sheet:
                 pr["sheet_name"] = sheet
                 fund_holdings = _parse_fund_sheet(wb[sheet], pr["fund_name"])
+                fund_holdings, applied = reference_data.map_holdings(fund_holdings, adr_map, adr_undl, known)
+                mappings += [(pr["fund_name"], *a) for a in applied]
+                for h in fund_holdings:
+                    if h.get("orig_ticker"):
+                        h["exchange_code"] = _extract_exchange_code(h["ticker"])
+                        h["country_derived"] = get_country_from_exchange(h["exchange_code"])
                 holdings_rows.extend(
                     (snapshot_id, pr["fund_name"], h["ticker"], h["weight"],
-                     h["exchange_code"], h["country_derived"], h["is_cash"])
+                     h["exchange_code"], h["country_derived"], h["is_cash"], h.get("orig_ticker"))
                     for h in fund_holdings
                 )
             else:
@@ -207,20 +224,20 @@ def ingest_bloomberg_excel(file_path: str, db_path: str, replace: bool = False,
         # Insert holdings
         conn.executemany(
             "INSERT INTO bbg_holdings "
-            "(snapshot_id, fund_name, ticker, weight, exchange_code, country_derived, is_cash) "
-            "VALUES (?, ?, ?, ?, ?, ?, ?)",
+            "(snapshot_id, fund_name, ticker, weight, exchange_code, country_derived, is_cash, orig_ticker) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
             holdings_rows,
         )
 
-        # Parse and insert master data
-        master_rows = _parse_master_data(wb["master_data"], snapshot_id)
         conn.executemany(
             "INSERT INTO bbg_master_data "
             "(snapshot_id, ticker, short_name, gics_industry, gics_sector, "
-            "country_bbg, market_cap_raw, market_cap_usd, isin, bb_unique_id) "
-            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-            master_rows,
+            "country_bbg, market_cap_raw, market_cap_usd, isin, bb_unique_id, security_typ, adr_undl, source) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'bloomberg')",
+            [r + (master_extra.get(r[1], {}).get("security_typ"), master_extra.get(r[1], {}).get("adr_undl"))
+             for r in master_rows],
         )
+        ov = reference_data.apply_master_overrides(conn, snapshot_id, overrides)
 
         conn.commit()
 
@@ -231,6 +248,8 @@ def ingest_bloomberg_excel(file_path: str, db_path: str, replace: bool = False,
             "num_funds_with_holdings": sum(1 for p in peer_rows if p["has_holdings"]),
             "num_holdings": len(holdings_rows),
             "num_master_rows": len(master_rows),
+            "num_overrides_applied": ov["inserted"] + ov["filled"],
+            "mappings": mappings,
             "errors": errors,
         }
         logger.info("Ingested %s: %s", file_name, summary)
@@ -329,7 +348,9 @@ def _parse_fund_sheet(ws, fund_name: str) -> list:
             except (ValueError, TypeError):
                 continue
 
-        is_cash = 1 if "Curncy" in ticker else 0
+        # cash/other: currencies, and anything that isn't an equity line once the template's
+        # security-type filter is gone ('CASH - EUR', 'FWD-USD', bonds, 'BASE CURRENCY CASH AND ONA')
+        is_cash = 0 if ticker.endswith(" Equity") else 1
         exchange_code = _extract_exchange_code(ticker)
         country_derived = get_country_from_exchange(exchange_code)
 
@@ -351,27 +372,54 @@ def _extract_exchange_code(ticker: str) -> str | None:
     return None
 
 
-def _parse_master_data(ws, snapshot_id: int) -> list:
-    """Parse master_data sheet into list of tuples for insertion."""
+def _parse_master_data(ws, snapshot_id: int) -> tuple[list, dict]:
+    """Parse master_data sheet. Columns A-H are positional (Ticker, Short Name, GICS Ind Name,
+    GICS Sector, Country, Market Cap, ISIN, Unique BB ID); optional extra columns are found by
+    header: 'Security Type' (SECURITY_TYP) and 'ADR Underlying' (ADR_UNDL_TICKER).
+    Returns (rows for insertion, {ticker: {'security_typ', 'adr_undl'}})."""
+    header = [str(h or "").strip().lower() for h in next(ws.iter_rows(min_row=1, max_row=1, values_only=True), ())]
+    def _col(*names):
+        for n in names:
+            if n in header:
+                return header.index(n)
+        return None
+    c_typ = _col("security type", "security_typ")
+    c_undl = _col("adr underlying", "adr_undl_ticker")
+    extra = {}
     rows = []
     for row in ws.iter_rows(min_row=2, values_only=True):
         if not row or not row[0]:
             continue
         ticker = str(row[0]).strip()
-        short_name = str(row[1]).strip() if row[1] else None
-        gics_industry = str(row[2]).strip() if row[2] else None
-        gics_sector = str(row[3]).strip() if row[3] else None
-        country_bbg = str(row[4]).strip() if row[4] else None
-        market_cap_raw = str(row[5]).strip() if row[5] else None
+        if not ticker or ticker.startswith("#"):
+            continue
+        row = tuple(row) + (None,) * max(0, 8 - len(row))
+
+        def _v(x):  # Bloomberg '#N/A N/A' / '#N/A Invalid Security' -> missing
+            s = str(x).strip() if x is not None else ""
+            return None if not s or s.startswith("#") else s
+
+        short_name = _v(row[1])
+        gics_industry = _v(row[2])
+        gics_sector = _v(row[3])
+        country_bbg = _v(row[4])
+        market_cap_raw = _v(row[5])
         market_cap_usd = _parse_market_cap(market_cap_raw)
-        isin = str(row[6]).strip() if row[6] else None
-        bb_unique_id = str(row[7]).strip() if row[7] else None
+        isin = _v(row[6])
+        bb_unique_id = _v(row[7])
 
         rows.append((
             snapshot_id, ticker, short_name, gics_industry, gics_sector,
             country_bbg, market_cap_raw, market_cap_usd, isin, bb_unique_id,
         ))
-    return rows
+        e = {}
+        for key, c in (("security_typ", c_typ), ("adr_undl", c_undl)):
+            v = row[c] if c is not None and c < len(row) else None
+            if v and not str(v).startswith("#"):
+                e[key] = str(v).strip()
+        if e:
+            extra[ticker] = e
+    return rows, extra
 
 
 def _parse_market_cap(raw: str | None) -> float | None:

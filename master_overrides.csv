@@ -1,0 +1,242 @@
+ticker,short_name,gics_sector,gics_industry,country,confidence,source,filled_on,verified_on,note
+000400 CH Equity,XJ ELECTRIC CO-A,Industrials,Electrical Equipment,CN,high,claude-knowledge,2026-11-30,,
+000528 CH Equity,GUANGXI LIUGONG-A,Industrials,Machinery,CN,high,claude-knowledge,2026-11-30,,
+000720 KS Equity,HYUNDAI ENG & CON,Industrials,Construction & Engineering,KR,high,claude-knowledge,2026-11-30,,
+000800 CH Equity,FAW JIEFANG GROU-A,Industrials,Machinery,CN,high,claude-knowledge,2026-11-30,,
+000878 CH Equity,YUNNAN COPPER-A,Materials,Metals & Mining,CN,high,claude-knowledge,2026-11-30,,
+000880 KS Equity,HANWHA CORP,Industrials,Industrial Conglomerates,KR,high,claude-knowledge,2026-11-30,,
+002008 CH Equity,HANS LASER TECH-A,Information Technology,"Electronic Equipment, Instruments & Components",CN,high,claude-knowledge,2026-11-30,,
+002019 CH Equity,YIFAN PHARMACEU-A,Health Care,Pharmaceuticals,CN,med,claude-knowledge,2026-11-30,,
+002106 CH Equity,SHENZHEN LAIBAO-A,Information Technology,"Electronic Equipment, Instruments & Components",CN,high,claude-knowledge,2026-11-30,,
+002182 CH Equity,BAOWU MAGNESIUM-A,Materials,Metals & Mining,CN,med,claude-knowledge,2026-11-30,,
+002250 CH Equity,LIANHE CHEMICAL-A,Materials,Chemicals,CN,med,claude-knowledge,2026-11-30,,
+002396 CH Equity,FUJIAN STAR-NET-A,Information Technology,Communications Equipment,CN,med,claude-knowledge,2026-11-30,,
+002701 CH Equity,ORG TECHNOLOGY-A,Materials,Containers & Packaging,CN,high,claude-knowledge,2026-11-30,,
+002812 CH Equity,YUNNAN ENERGY N-A,Materials,Chemicals,CN,med,claude-knowledge,2026-11-30,,"SEMCORP, battery separators"
+004170 KS Equity,SHINSEGAE INC,Consumer Discretionary,Broadline Retail,KR,high,claude-knowledge,2026-11-30,,
+006280 KS Equity,GC BIOPHARMA,Health Care,Biotechnology,KR,high,claude-knowledge,2026-11-30,,
+006360 KS Equity,GS ENGINEERING,Industrials,Construction & Engineering,KR,high,claude-knowledge,2026-11-30,,
+010060 KS Equity,OCI HOLDINGS CO,Materials,Chemicals,KR,high,claude-knowledge,2026-11-30,,
+011070 KS Equity,LG INNOTEK CO LTD,Information Technology,"Electronic Equipment, Instruments & Components",KR,high,claude-knowledge,2026-11-30,,
+028050 KS Equity,SAMSUNG E&A CO,Industrials,Construction & Engineering,KR,high,claude-knowledge,2026-11-30,,
+031980 KS Equity,PSK HOLDINGS INC,Information Technology,Semiconductors & Semiconductor Equipment,KR,med,claude-knowledge,2026-11-30,,
+036570 KS Equity,NCSOFT CORP,Communication Services,Entertainment,KR,high,claude-knowledge,2026-11-30,,
+069960 KS Equity,HYUNDAI DEPT STOR,Consumer Discretionary,Broadline Retail,KR,high,claude-knowledge,2026-11-30,,
+1112 HK Equity,H&H INTERNATIONAL,Consumer Staples,Food Products,CN,med,claude-knowledge,2026-11-30,,
+1138 HK Equity,COSCO SHIP ENERG-H,Energy,"Oil, Gas & Consumable Fuels",CN,high,claude-knowledge,2026-11-30,,
+1157 HK Equity,ZOOMLION HEAVY-H,Industrials,Machinery,CN,high,claude-knowledge,2026-11-30,,
+1286 HK Equity,IMPRO PRECISION,Industrials,Machinery,CN,med,claude-knowledge,2026-11-30,,
+1560 TT Equity,KINIK CO,Information Technology,Semiconductors & Semiconductor Equipment,TW,med,claude-web (OpenFIGI + search),2026-11-30,,CMP disks; could be Machinery
+1736 TT Equity,JOHNSON HEALTH TE,Consumer Discretionary,Leisure Products,TW,high,claude-knowledge,2026-11-30,,
+175330 KS Equity,JB FINANCIAL GROU,Financials,Banks,KR,high,claude-knowledge,2026-11-30,,
+23 HK Equity,BANK OF EAST ASIA,Financials,Banks,HK,high,claude-knowledge,2026-11-30,,
+2313 TT Equity,COMPEQ MANUFACTUR,Information Technology,"Electronic Equipment, Instruments & Components",TW,high,claude-knowledge,2026-11-30,,
+2337 TT Equity,MACRONIX INTL,Information Technology,Semiconductors & Semiconductor Equipment,TW,high,claude-knowledge,2026-11-30,,
+2343 HK Equity,PACIFIC BASIN SHI,Industrials,Marine Transportation,HK,high,claude-knowledge,2026-11-30,,
+2344 TT Equity,WINBOND ELECTRONI,Information Technology,Semiconductors & Semiconductor Equipment,TW,high,claude-knowledge,2026-11-30,,
+2354 TT Equity,FOXCONN TECHNOLOG,Information Technology,"Electronic Equipment, Instruments & Components",TW,high,claude-knowledge,2026-11-30,,
+2386 HK Equity,SINOPEC ENGINEE-H,Industrials,Construction & Engineering,CN,high,claude-knowledge,2026-11-30,,
+2388 HK Equity,BOC HONG KONG HOL,Financials,Banks,HK,high,claude-knowledge,2026-11-30,,
+241710 KS Equity,COSMECCA KOREA,Consumer Staples,Personal Care Products,KR,high,claude-knowledge,2026-11-30,,
+2421 TT Equity,SUNONWEALTH ELEC,Information Technology,"Electronic Equipment, Instruments & Components",TW,high,claude-knowledge,2026-11-30,,
+2475 HK Equity,LUXSHARE PRECISION-H,Information Technology,"Electronic Equipment, Instruments & Components",CN,high,claude-web (OpenFIGI + search),2026-11-30,,H-share IPO Jul 2026
+2476 HK Equity,VICTORY GIANT-H,Information Technology,"Electronic Equipment, Instruments & Components",CN,high,claude-web (OpenFIGI + search),2026-11-30,,H-share IPO Apr 2026
+257720 KS Equity,SILICON2 CO LTD,Consumer Staples,Consumer Staples Distribution & Retail,KR,high,claude-knowledge,2026-11-30,,
+2631 HK Equity,SICC CO-H,Information Technology,Semiconductors & Semiconductor Equipment,CN,high,claude-web (OpenFIGI + search),2026-11-30,,SiC substrates
+2689 HK Equity,NINE DRAGONS PAPE,Materials,Paper & Forest Products,CN,high,claude-knowledge,2026-11-30,,
+300428 CH Equity,LIZHONG SITONG-A,Materials,Metals & Mining,CN,med,claude-web (OpenFIGI + search),2026-11-30,,aluminium alloys/wheels; GICS judgement
+300685 CH Equity,AMOY DIAGNOSTICS-A,Health Care,Health Care Equipment & Supplies,CN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI
+300693 CH Equity,SHENZHEN SINEXC-A,Industrials,Electrical Equipment,CN,med,claude-knowledge,2026-11-30,,
+3036 TT Equity,WT MICROELECTRONI,Information Technology,"Electronic Equipment, Instruments & Components",TW,high,claude-knowledge,2026-11-30,,
+3044 TT Equity,TRIPOD TECHNOLOGY,Information Technology,"Electronic Equipment, Instruments & Components",TW,high,claude-knowledge,2026-11-30,,
+3200 HK Equity,HAN'S CNC TECH-H,Industrials,Machinery,CN,high,claude-web (OpenFIGI + search),2026-11-30,,H-share IPO Feb 2026
+3308 HK Equity,ZHONGJI INNOLIGHT-H,Information Technology,Communications Equipment,CN,high,claude-web (OpenFIGI + search),2026-11-30,,H-share IPO Jul 2026
+3347 HK Equity,HANGZHOU TIGERM-H,Health Care,Life Sciences Tools & Services,CN,high,claude-knowledge,2026-11-30,,
+3363 TT Equity,FOCI FIBER OPTIC,Information Technology,Communications Equipment,TW,med,claude-knowledge,2026-11-30,,
+3759 HK Equity,PHARMARON BEIJ-H,Health Care,Life Sciences Tools & Services,CN,high,claude-knowledge,2026-11-30,,
+38 HK Equity,FIRST TRACTOR-H,Industrials,Machinery,CN,high,claude-knowledge,2026-11-30,,
+3900 HK Equity,GREENTOWN CHINA,Real Estate,Real Estate Management & Development,CN,high,claude-knowledge,2026-11-30,,
+506 HK Equity,CHINA FOODS LTD,Consumer Staples,Beverages,CN,high,claude-knowledge,2026-11-30,,
+5483 TT Equity,SINO-AMERICAN SILI,Information Technology,Semiconductors & Semiconductor Equipment,TW,high,claude-knowledge,2026-11-30,,
+5536 TT Equity,ACTER GROUP CORP,Industrials,Construction & Engineering,TW,high,claude-knowledge,2026-11-30,,
+600057 CH Equity,XIAMEN XIANGYU-A,Industrials,Trading Companies & Distributors,CN,med,claude-knowledge,2026-11-30,,
+600125 CH Equity,CHINA RAILWAY T-A,Industrials,Ground Transportation,CN,med,claude-knowledge,2026-11-30,,
+600166 CH Equity,BEIQI FOTON MOT-A,Industrials,Machinery,CN,high,claude-knowledge,2026-11-30,,
+600499 CH Equity,KEDA INDUSTRIAL-A,Industrials,Machinery,CN,high,claude-knowledge,2026-11-30,,
+600511 CH Equity,CHINA NATL MEDI-A,Health Care,Health Care Providers & Services,CN,high,claude-knowledge,2026-11-30,,
+600535 CH Equity,TASLY PHARMACEU-A,Health Care,Pharmaceuticals,CN,high,claude-knowledge,2026-11-30,,
+600637 CH Equity,ORIENTAL PEARL-A,Communication Services,Entertainment,CN,med,claude-knowledge,2026-11-30,,
+600667 CH Equity,WUXI TAIJI INDUS-A,Information Technology,Semiconductors & Semiconductor Equipment,CN,med,claude-web (OpenFIGI + search),2026-11-30,,could be Construction & Engineering
+600782 CH Equity,XINYU IRON & ST-A,Materials,Metals & Mining,CN,high,claude-knowledge,2026-11-30,,
+600835 CH Equity,SHANGHAI MECH-A,Industrials,Machinery,CN,high,claude-knowledge,2026-11-30,,
+601163 CH Equity,TRIANGLE TYRE-A,Consumer Discretionary,Automobile Components,CN,high,claude-knowledge,2026-11-30,,
+601212 CH Equity,BAIYIN NONFERRO-A,Materials,Metals & Mining,CN,high,claude-knowledge,2026-11-30,,
+601615 CH Equity,MING YANG SMART-A,Industrials,Electrical Equipment,CN,high,claude-knowledge,2026-11-30,,
+601677 CH Equity,HENAN MINGTAI AL-A,Materials,Metals & Mining,CN,med,claude-knowledge,2026-11-30,,
+6031 HK Equity,SANY HEAVY IND-H,Industrials,Machinery,CN,high,claude-web (OpenFIGI + search),2026-11-30,,H-share
+603218 CH Equity,RIYUE HEAVY IND-A,Industrials,Machinery,CN,high,claude-web (OpenFIGI + search),2026-11-30,,wind turbine castings
+603268 CH Equity,GUANGDONG SONGFA-A,Industrials,Machinery,CN,med,claude-web (OpenFIGI + search),2026-11-30,,owns Hengli Heavy (shipbuilding)
+603308 CH Equity,ANHUI YINGLIU-A,Industrials,Machinery,CN,med,claude-web (OpenFIGI + search),2026-11-30,,turbine/aero castings
+603699 CH Equity,NEWAY VALVE-A,Industrials,Machinery,CN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI
+603979 CH Equity,JCHX MINING MANA-A,Materials,Metals & Mining,CN,high,claude-knowledge,2026-11-30,,
+6082 HK Equity,BIREN TECH-H,Information Technology,Semiconductors & Semiconductor Equipment,CN,high,claude-web (OpenFIGI + search),2026-11-30,,IPO Jan 2026
+631 HK Equity,SANY HEAVY EQUIP,Industrials,Machinery,CN,high,claude-knowledge,2026-11-30,,
+6670 TT Equity,FUSHENG PRECISION,Consumer Discretionary,Leisure Products,TW,high,claude-web (OpenFIGI + search),2026-11-30,,golf club heads
+668 HK Equity,ANKER INNOVATIONS-H,Information Technology,"Technology Hardware, Storage & Peripherals",CN,med,claude-web (OpenFIGI + search),2026-11-30,,IPO Jul 2026; GICS judgement
+6758 JP Equity,SONY GROUP CORP,Consumer Discretionary,Household Durables,JP,high,claude-knowledge,2026-11-30,,
+6809 HK Equity,MONTAGE TECH-H,Information Technology,Semiconductors & Semiconductor Equipment,CN,high,claude-web (OpenFIGI + search),2026-11-30,,H-share IPO Feb 2026
+688002 CH Equity,RAYTRON TECHNOL-A,Information Technology,"Electronic Equipment, Instruments & Components",CN,med,claude-knowledge,2026-11-30,,
+688825 CH Equity,CXMT CORP-A,Information Technology,Semiconductors & Semiconductor Equipment,CN,high,claude-web (OpenFIGI + search),2026-11-30,,STAR IPO Jul 2026
+6944 TT Equity,MEGA UNION TECH,Industrials,Construction & Engineering,TW,med,claude-web (OpenFIGI + search),2026-11-30,,fab water systems
+6951 HK Equity,CHAOZHOU 3-CIRCLE-H,Information Technology,"Electronic Equipment, Instruments & Components",CN,high,claude-web (OpenFIGI + search),2026-11-30,,H-share IPO Jul 2026
+7688 HK Equity,TOPNC-H,Industrials,Machinery,CN,high,claude-web (OpenFIGI + search),2026-11-30,,IPO May 2026
+773 HK Equity,CHINA METAL RECYCLE,Materials,Metals & Mining,CN,med,claude-web (OpenFIGI + search),2026-11-30,,long suspended
+7974 JP Equity,NINTENDO CO LTD,Communication Services,Entertainment,JP,high,claude-knowledge,2026-11-30,,
+817 HK Equity,CHINA JINMAO HOLD,Real Estate,Real Estate Management & Development,CN,high,claude-knowledge,2026-11-30,,
+868 HK Equity,XINYI GLASS,Industrials,Building Products,CN,high,claude-knowledge,2026-11-30,,
+874 HK Equity,GUANGZHOU BAIYUN-H,Health Care,Pharmaceuticals,CN,high,claude-knowledge,2026-11-30,,
+8996 TT Equity,KAORI HEAT TREATMN,Industrials,Machinery,TW,med,claude-knowledge,2026-11-30,,
+9903 HK Equity,ILUVATAR COREX-H,Information Technology,Semiconductors & Semiconductor Equipment,CN,high,claude-web (OpenFIGI + search),2026-11-30,,IPO Jan 2026
+9914 TT Equity,MERIDA INDUSTRY,Consumer Discretionary,Leisure Products,TW,high,claude-knowledge,2026-11-30,,
+AAL LN Equity,ANGLO AMERICAN PLC,Materials,Metals & Mining,GB,high,claude-knowledge,2026-11-30,,
+ABDL IN Equity,ALLIED BLENDERS,Consumer Staples,Beverages,IN,high,claude-knowledge,2026-11-30,,
+ABRA CN Equity,ABRASILVER RESOUR,Materials,Metals & Mining,AR,high,claude-knowledge,2026-11-30,,"Canadian-listed, project in Argentina"
+ADANIGR IN Equity,ADANI GREEN ENERG,Utilities,Independent Power and Renewable Electricity Producers,IN,high,claude-knowledge,2026-11-30,,
+AEFES TI Equity,ANADOLU EFES,Consumer Staples,Beverages,TR,high,claude-knowledge,2026-11-30,,
+ALPHADHA UH Equity,ALPHA DHABI HOLDI,Industrials,Industrial Conglomerates,AE,high,claude-knowledge,2026-11-30,,
+AMAGI IN Equity,AMAGI MEDIA LABS,Information Technology,Software,IN,med,claude-knowledge,2026-11-30,,
+ANTHEM IN Equity,ANTHEM BIOSCIENCE,Health Care,Life Sciences Tools & Services,IN,high,claude-knowledge,2026-11-30,,
+ARCIL IN Equity,ASSET RECONSTRUCTION,Financials,Financial Services,IN,med,claude-web (OpenFIGI + search),2026-11-30,,IPO Sep 2026; GICS industry judgement
+ARCP IN Equity,ANANT RAJ LTD,Real Estate,Real Estate Management & Development,IN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI
+ARI SJ Equity,AFRICAN RAINBOW,Materials,Metals & Mining,ZA,high,claude-knowledge,2026-11-30,,
+ASAI3 BZ Equity,SENDAS DISTRIBUID,Consumer Staples,Consumer Staples Distribution & Retail,BR,high,claude-knowledge,2026-11-30,,Assai
+ATM NZ Equity,A2 MILK CO LTD,Consumer Staples,Food Products,NZ,high,claude-knowledge,2026-11-30,,
+AWL IN Equity,AWL AGRI BUSINESS,Consumer Staples,Food Products,IN,high,claude-knowledge,2026-11-30,,formerly Adani Wilmar
+AYE IN Equity,AYE FINANCE LTD,Financials,Consumer Finance,IN,med,claude-knowledge,2026-11-30,,
+BAJAJCON IN Equity,BAJAJ CONSUMER,Consumer Staples,Personal Care Products,IN,high,claude-knowledge,2026-11-30,,
+BGEO LN Equity,LION FINANCE GROU,Financials,Banks,GE,high,claude-knowledge,2026-11-30,,formerly Bank of Georgia Group
+BHP AU Equity,BHP GROUP LTD,Materials,Metals & Mining,AU,high,claude-knowledge,2026-11-30,,
+BOI IN Equity,BANK OF INDIA,Financials,Banks,IN,high,claude-knowledge,2026-11-30,,
+BOMH IN Equity,BANK OF MAHARASHTRA,Financials,Banks,IN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI
+BUKA IJ Equity,BUKALAPAK.COM,Consumer Discretionary,Broadline Retail,ID,high,claude-knowledge,2026-11-30,,
+CCOLA TI Equity,COCA-COLA ICECEK,Consumer Staples,Beverages,TR,high,claude-knowledge,2026-11-30,,
+CCU CI Equity,CERVECERIAS UNIDA,Consumer Staples,Beverages,CL,high,claude-knowledge,2026-11-30,,
+CL US Equity,COLGATE-PALMOLIVE,Consumer Staples,Household Products,US,high,claude-knowledge,2026-11-30,,
+CLEANMAX IN Equity,CLEAN MAX ENVIRO,Utilities,Independent Power and Renewable Electricity Producers,IN,med,claude-knowledge,2026-11-30,,
+CMRGREEN IN Equity,CMR GREEN TECHNOL,Materials,Metals & Mining,IN,med,claude-knowledge,2026-11-30,,
+COGN3 BZ Equity,COGNA EDUCACAO,Consumer Discretionary,Diversified Consumer Services,BR,high,claude-knowledge,2026-11-30,,
+CPALL TB Equity,CP ALL PCL,Consumer Staples,Consumer Staples Distribution & Retail,TH,high,claude-knowledge,2026-11-30,,
+CRS IN Equity,CERA SANITARYWARE,Industrials,Building Products,IN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI
+CSG NA Equity,CSG GROUP,Industrials,Aerospace & Defense,CZ,med,claude-knowledge,2026-11-30,,"Czechoslovak Group, Amsterdam listing 2026"
+CURY3 BZ Equity,CURY CONSTRUTORA,Consumer Discretionary,Household Durables,BR,high,claude-knowledge,2026-11-30,,
+DGKC PA Equity,DG KHAN CEMENT,Materials,Construction Materials,PK,high,claude-knowledge,2026-11-30,,
+DGM IN Equity,DECCAN GOLD MINES,Materials,Metals & Mining,IN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI
+DIACABS IN Equity,DIAMOND POWER INFRA,Industrials,Electrical Equipment,IN,high,claude-web (OpenFIGI + search),2026-11-30,,cables and conductors
+DMX VN Equity,DIEN MAY XANH,Consumer Discretionary,Specialty Retail,VN,med,claude-knowledge,2026-11-30,,Mobile World electronics retail arm
+DRD SJ Equity,DRDGOLD LTD,Materials,Metals & Mining,ZA,high,claude-knowledge,2026-11-30,,
+EASTPIPE AB Equity,EAST PIPES INTEGR,Materials,Metals & Mining,SA,med,claude-knowledge,2026-11-30,,
+EIC AB Equity,ELECTRICAL INDUST,Industrials,Electrical Equipment,SA,med,claude-knowledge,2026-11-30,,
+ELHA GA Equity,ELVALHALCOR,Materials,Metals & Mining,GR,high,claude-knowledge,2026-11-30,,
+ENTERO IN Equity,ENTERO HEALTHCARE,Health Care,Health Care Providers & Services,IN,high,claude-knowledge,2026-11-30,,
+FNXC IN Equity,FINOLEX CABLES,Industrials,Electrical Equipment,IN,high,claude-knowledge,2026-11-30,,
+FRACTAL IN Equity,FRACTAL ANALYTICS,Information Technology,IT Services,IN,high,claude-knowledge,2026-11-30,,
+FXPO LN Equity,FERREXPO PLC,Materials,Metals & Mining,UA,med,claude-knowledge,2026-11-30,,mines in Ukraine
+GABR IN Equity,GABRIEL INDIA,Consumer Discretionary,Automobile Components,IN,high,claude-knowledge,2026-11-30,,
+GALP PL Equity,GALP ENERGIA SGPS,Energy,"Oil, Gas & Consumable Fuels",PT,high,claude-knowledge,2026-11-30,,
+GLEN LN Equity,GLENCORE PLC,Materials,Metals & Mining,CH,high,claude-knowledge,2026-11-30,,
+GSPLTRAN IN Equity,GSPL TRANSMISSION,Utilities,Gas Utilities,IN,med,claude-knowledge,2026-11-30,,Gujarat State Petronet demerger
+GUJENERG IN Equity,GUJARAT ENERGY LTD,Utilities,Gas Utilities,IN,high,claude-web (OpenFIGI + search),2026-11-30,,ex-Gujarat Gas
+HMFC IN Equity,HFCL LTD,Information Technology,Communications Equipment,IN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI HMFC/IN = HFCL
+HORIZONI IN Equity,HORIZON INDL PARKS,Real Estate,Real Estate Management & Development,IN,med,claude-web (OpenFIGI + search),2026-11-30,,IPO Aug 2026; could be Industrial REITs
+HSBA LN Equity,HSBC HOLDINGS PLC,Financials,Banks,GB,high,claude-knowledge,2026-11-30,,
+IFX GR Equity,INFINEON TECH,Information Technology,Semiconductors & Semiconductor Equipment,DE,high,claude-knowledge,2026-11-30,,
+IHC UH Equity,INTL HOLDING CO,Industrials,Industrial Conglomerates,AE,high,claude-knowledge,2026-11-30,,
+INDOMIM IN Equity,INDO-MIM LTD,Industrials,Machinery,IN,med,claude-web (OpenFIGI + search),2026-11-30,,IPO Jul 2026; GICS judgement
+INTP IJ Equity,INDOCEMENT TUNGGA,Materials,Construction Materials,ID,high,claude-knowledge,2026-11-30,,
+ITCHOTEL IN Equity,ITC HOTELS LTD,Consumer Discretionary,"Hotels, Restaurants & Leisure",IN,high,claude-knowledge,2026-11-30,,
+JM SP Equity,JARDINE MATHESON,Industrials,Industrial Conglomerates,HK,high,claude-knowledge,2026-11-30,,
+JSWDULUX IN Equity,JSW DULUX LTD,Materials,Chemicals,IN,med,claude-knowledge,2026-11-30,,formerly Akzo Nobel India
+JUNIPER IN Equity,JUNIPER HOTELS,Consumer Discretionary,"Hotels, Restaurants & Leisure",IN,high,claude-knowledge,2026-11-30,,
+KISSHT IN Equity,ONEMI TECHNOLOGY,Financials,Consumer Finance,IN,med,claude-knowledge,2026-11-30,,Kissht
+KNT CN Equity,K92 MINING INC,Materials,Metals & Mining,PG,high,claude-knowledge,2026-11-30,,"Canadian-listed, mine in Papua New Guinea"
+KO US Equity,COCA-COLA CO/THE,Consumer Staples,Beverages,US,high,claude-knowledge,2026-11-30,,
+KOEL IN Equity,KIRLOSKAR OIL ENG,Industrials,Machinery,IN,high,claude-knowledge,2026-11-30,,
+KRN IN Equity,KRN HEAT EXCHANGE,Industrials,Building Products,IN,med,claude-knowledge,2026-11-30,,
+KUSUMGAR IN Equity,KUSUMGAR CORP,Materials,Chemicals,IN,med,claude-knowledge,2026-11-30,,
+LICI IN Equity,LIFE INSURANCE CO,Financials,Insurance,IN,high,claude-knowledge,2026-11-30,,
+LMAX IN Equity,LUMAX AUTO TECH,Consumer Discretionary,Automobile Components,IN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI
+LTM IN Equity,LTM LTD,Information Technology,IT Services,IN,med,claude-knowledge,2026-11-30,,"LTIMindtree, renamed"
+MAHGL IN Equity,MAHANAGAR GAS,Utilities,Gas Utilities,IN,high,claude-knowledge,2026-11-30,,
+MANIPALH IN Equity,MANIPAL HEALTH,Health Care,Health Care Providers & Services,IN,med,claude-knowledge,2026-11-30,,
+MDNE3 BZ Equity,MOURA DUBEUX,Consumer Discretionary,Household Durables,BR,high,claude-knowledge,2026-11-30,,
+MOLBIO IN Equity,MOLBIO DIAGNOSTIC,Health Care,Health Care Equipment & Supplies,IN,med,claude-knowledge,2026-11-30,,
+MONEYVIE IN Equity,MONEYVIEW LTD,Financials,Consumer Finance,IN,med,claude-knowledge,2026-11-30,,
+MPARK TI Equity,MLP SAGLIK HIZMET,Health Care,Health Care Providers & Services,TR,high,claude-knowledge,2026-11-30,,
+MRL IN Equity,CHENNAI PETROLEUM,Energy,"Oil, Gas & Consumable Fuels",IN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI (ex-Madras Refineries)
+MRPL IN Equity,MANGALORE REFINER,Energy,"Oil, Gas & Consumable Fuels",IN,high,claude-knowledge,2026-11-30,,
+MTELEKOM HB Equity,MAGYAR TELEKOM,Communication Services,Diversified Telecommunication Services,HU,high,claude-knowledge,2026-11-30,,
+NACL IN Equity,NACL INDUSTRIES,Materials,Chemicals,IN,high,claude-knowledge,2026-11-30,,
+NATU3 BZ Equity,NATURA COSMETICOS,Consumer Staples,Personal Care Products,BR,high,claude-knowledge,2026-11-30,,
+NAZARA IN Equity,NAZARA TECHNOLOGI,Communication Services,Entertainment,IN,high,claude-knowledge,2026-11-30,,
+NCKL IJ Equity,TRIMEGAH BANGUN,Materials,Metals & Mining,ID,high,claude-knowledge,2026-11-30,,Harita Nickel
+NESCO IN Equity,NESCO LTD,Industrials,Commercial Services & Supplies,IN,med,claude-knowledge,2026-11-30,,
+NESTLE NL Equity,NESTLE NIGERIA,Consumer Staples,Food Products,NG,high,claude-knowledge,2026-11-30,,
+NIC AU Equity,NICKEL INDUSTRIES,Materials,Metals & Mining,ID,high,claude-knowledge,2026-11-30,,"Australian-listed, operations in Indonesia"
+OAH IN Equity,EIH ASSOC HOTELS,Consumer Discretionary,"Hotels, Restaurants & Leisure",IN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI
+OLECTRA IN Equity,OLECTRA GREENTECH,Industrials,Machinery,IN,high,claude-knowledge,2026-11-30,,
+OMNI IN Equity,OMNITECH ENGINEERING,Industrials,Machinery,IN,high,claude-web (OpenFIGI + search),2026-11-30,,IPO Mar 2026
+OPL PW Equity,ORANGE POLSKA SA,Communication Services,Diversified Telecommunication Services,PL,high,claude-knowledge,2026-11-30,,
+ORKLAIND IN Equity,ORKLA INDIA LTD,Consumer Staples,Food Products,IN,high,claude-knowledge,2026-11-30,,
+PAGS US Equity,PAGSEGURO DIGI-A,Financials,Financial Services,BR,high,claude-knowledge,2026-11-30,,
+PGAS IJ Equity,PERUSAHAAN GAS NE,Utilities,Gas Utilities,ID,high,claude-knowledge,2026-11-30,,
+PIRAMALF IN Equity,PIRAMAL FINANCE,Financials,Consumer Finance,IN,high,claude-knowledge,2026-11-30,,
+PME AU Equity,PRO MEDICUS LTD,Health Care,Health Care Technology,AU,high,claude-knowledge,2026-11-30,,
+PRESIGHT UH Equity,PRESIGHT AI HOLDI,Information Technology,Software,AE,high,claude-knowledge,2026-11-30,,
+PRSMJ IN Equity,PRISM JOHNSON,Materials,Construction Materials,IN,high,claude-knowledge,2026-11-30,,
+PTC PA Equity,PAKISTAN TELECOM,Communication Services,Diversified Telecommunication Services,PK,med,claude-knowledge,2026-11-30,,
+RBK IN Equity,RBL BANK LTD,Financials,Banks,IN,high,claude-knowledge,2026-11-30,,
+RENTOMOJ IN Equity,RENTOMOJO LTD,Consumer Discretionary,Specialty Retail,IN,med,claude-web (OpenFIGI + search),2026-11-30,,IPO Sep 2026; GICS judgement
+RGYAS TI Equity,RONESANS GAYRIMEN,Real Estate,Diversified REITs,TR,med,claude-knowledge,2026-11-30,,
+ROHL IN Equity,ROYAL ORCHID HOTEL,Consumer Discretionary,"Hotels, Restaurants & Leisure",IN,med,claude-knowledge,2026-11-30,,
+S32 AU Equity,SOUTH32 LTD,Materials,Metals & Mining,AU,high,claude-knowledge,2026-11-30,,
+SBIFUNDS IN Equity,SBI FUNDS MANAGEM,Financials,Capital Markets,IN,med,claude-knowledge,2026-11-30,,
+SBLK US Equity,STAR BULK CARRIER,Industrials,Marine Transportation,GR,high,claude-knowledge,2026-11-30,,
+SHADOWF IN Equity,SHADOWFAX TECHNOL,Industrials,Air Freight & Logistics,IN,med,claude-knowledge,2026-11-30,,
+SHIPROCK IN Equity,SHIPROCKET,Industrials,Air Freight & Logistics,IN,med,claude-knowledge,2026-11-30,,
+SIND US Equity,SINDA LTD,Materials,Metals & Mining,MX,med,claude-web (OpenFIGI + search),2026-11-30,,silver/gold miner in Mexico
+SISE TI Equity,TURKIYE SISE CAM,Industrials,Industrial Conglomerates,TR,high,claude-knowledge,2026-11-30,,
+SLB US Equity,SLB LTD,Energy,Energy Equipment & Services,US,high,claude-knowledge,2026-11-30,,
+SMLMAH IN Equity,SML MAHINDRA LTD,Industrials,Machinery,IN,high,claude-knowledge,2026-11-30,,formerly SML Isuzu
+SN US Equity,SHARKNINJA INC,Consumer Discretionary,Household Durables,US,high,claude-knowledge,2026-11-30,,
+SNEX US Equity,STONEX GROUP INC,Financials,Capital Markets,US,high,claude-knowledge,2026-11-30,,
+SPP SJ Equity,SPAR GROUP LTD,Consumer Staples,Consumer Staples Distribution & Retail,ZA,high,claude-knowledge,2026-11-30,,
+SSI VN Equity,SSI SECURITIES,Financials,Capital Markets,VN,high,claude-knowledge,2026-11-30,,
+STE SP Equity,ST ENGINEERING,Industrials,Aerospace & Defense,SG,high,claude-knowledge,2026-11-30,,
+STM SP Equity,SEATRIUM LTD,Industrials,Machinery,SG,med,claude-knowledge,2026-11-30,,
+SUDEEPPH IN Equity,SUDEEP PHARMA LTD,Materials,Chemicals,IN,med,claude-web (OpenFIGI + search),2026-11-30,,excipients; could be Health Care
+SUNTV IN Equity,SUN TV NETWORK,Communication Services,Media,IN,high,claude-knowledge,2026-11-30,,
+SWANCORP IN Equity,SWAN CORP LTD,Industrials,Industrial Conglomerates,IN,low,claude-knowledge,2026-11-30,,formerly Swan Energy
+TALABAT UH Equity,TALABAT HOLDING,Consumer Discretionary,"Hotels, Restaurants & Leisure",AE,med,claude-knowledge,2026-11-30,,
+TEMPSENS IN Equity,TEMPSENS INSTRUME,Information Technology,"Electronic Equipment, Instruments & Components",IN,med,claude-knowledge,2026-11-30,,
+TEN IM Equity,TENARIS SA,Energy,Energy Equipment & Services,LU,high,claude-knowledge,2026-11-30,,
+TITAGARH IN Equity,TITAGARH RAIL SYS,Industrials,Machinery,IN,high,claude-knowledge,2026-11-30,,
+TKFEN TI Equity,TEKFEN HOLDING,Industrials,Construction & Engineering,TR,high,claude-knowledge,2026-11-30,,
+TOPG MK Equity,TOP GLOVE CORP,Health Care,Health Care Equipment & Supplies,MY,high,claude-knowledge,2026-11-30,,
+TSTY IN Equity,TASTY BITE EATABLES,Consumer Staples,Food Products,IN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI
+TTCH IN Equity,TATA CHEMICALS,Materials,Chemicals,IN,high,claude-knowledge,2026-11-30,,
+TTE US Equity,TOTALENERGIES SE,Energy,"Oil, Gas & Consumable Fuels",FR,high,claude-knowledge,2026-11-30,,
+TTKOM TI Equity,TURK TELEKOMUNIKA,Communication Services,Diversified Telecommunication Services,TR,high,claude-knowledge,2026-11-30,,
+TTKP IN Equity,TTK PRESTIGE LTD,Consumer Discretionary,Household Durables,IN,high,claude-knowledge,2026-11-30,,
+UTLM UZ Equity,UZBEKTELECOM,Communication Services,Diversified Telecommunication Services,UZ,med,claude-knowledge,2026-11-30,,
+VAML IN Equity,VEDANTA ALUMINIUM,Materials,Metals & Mining,IN,high,claude-web (OpenFIGI + search),2026-11-30,,"Vedanta demerger, listed Jun 2026"
+VARMORA IN Equity,VARMORA GRANITO,Industrials,Building Products,IN,med,claude-knowledge,2026-11-30,,
+VEDPOWER IN Equity,VEDANTA POWER,Utilities,Independent Power and Renewable Electricity Producers,IN,med,claude-knowledge,2026-11-30,,Vedanta demerger
+VHM VN Equity,VINHOMES JSC,Real Estate,Real Estate Management & Development,VN,high,claude-knowledge,2026-11-30,,
+VIJAYA IN Equity,VIJAYA DIAGNOSTIC,Health Care,Health Care Providers & Services,IN,high,claude-knowledge,2026-11-30,,
+VISL IN Equity,VEDANTA IRON&STEEL,Materials,Metals & Mining,IN,high,claude-web (OpenFIGI + search),2026-11-30,,Vedanta demerger
+VOGL IN Equity,VEDANTA OIL & GAS,Energy,"Oil, Gas & Consumable Fuels",IN,high,claude-web (OpenFIGI + search),2026-11-30,,Vedanta demerger
+WHL SJ Equity,WOOLWORTHS HLDGS,Consumer Discretionary,Broadline Retail,ZA,high,claude-knowledge,2026-11-30,,
+WLCO IN Equity,WELSPUN CORP LTD,Materials,Metals & Mining,IN,high,claude-web (OpenFIGI + search),2026-11-30,,OpenFIGI; steel line pipe
+YATHARTH IN Equity,YATHARTH HOSPITAL,Health Care,Health Care Providers & Services,IN,high,claude-knowledge,2026-11-30,,
+ZEN IN Equity,ZEN TECHNOLOGIES,Industrials,Aerospace & Defense,IN,high,claude-knowledge,2026-11-30,,
+ZOTA IN Equity,ZOTA HEALTH CARE,Consumer Staples,Consumer Staples Distribution & Retail,IN,med,claude-knowledge,2026-11-30,,
