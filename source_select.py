@@ -24,7 +24,7 @@ from datetime import date
 
 import pandas as pd
 
-from bloomberg_loader import load_holdings, load_master_data, get_peer_funds, load_ft_snapshot_data, FT_TO_BBG_NAME
+from bloomberg_loader import load_holdings, load_master_data, get_peer_funds, load_ft_snapshot_data, FT_TO_BBG_NAME, FT_NAME_ALIASES
 from peer_analytics import enrich_holdings
 
 # Bloomberg fund name -> FT fund name (FT names are the identity used on the Top 10 tab)
@@ -209,7 +209,7 @@ def _ft_names_by_isin(db_path: str) -> dict:
         if not conn.execute("SELECT name FROM sqlite_master WHERE name='ft_fund_isin'").fetchone():
             return {}
         rows = conn.execute("SELECT isin, fund_name FROM ft_fund_isin ORDER BY last_seen").fetchall()
-        return {r[0].upper(): r[1] for r in rows}
+        return {r[0].upper(): FT_NAME_ALIASES.get(r[1], r[1]) for r in rows}
     finally:
         conn.close()
 

@@ -9,7 +9,7 @@ import plotly.graph_objects as go
 from bloomberg_loader import (
     init_bbg_db, get_available_snapshots,
     get_peer_funds, load_holdings, load_master_data,
-    get_latest_bloomberg_snapshot_id, load_ft_snapshot_data,
+    get_latest_bloomberg_snapshot_id, load_ft_snapshot_data, FT_NAME_ALIASES,
     get_ft_snapshots,
 )
 from source_select import select_all, _ft_names_by_isin
@@ -745,7 +745,7 @@ def _normalize_ft_fund_name(name: str) -> str:
     # Fix Nomura unicode/encoding variants
     name = name.replace(" ? ", " - ")
     name = name.replace("\u2013", "-").replace("\u2014", "-")
-    return name
+    return FT_NAME_ALIASES.get(name, name)
 
 
 # Funds to exclude from Old View (duplicates in historical data)

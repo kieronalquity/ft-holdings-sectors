@@ -43,6 +43,28 @@ funds:
   - url: "https://markets.ft.com/data/funds/tearsheet/holdings?s=LU0511423146:USD"
     peer_set: India
     # Kotak Funds - India Midcap Fund A USD Acc
+  # Added Dec 2026: Bloomberg India peers that had no FT entry (same ISIN as the Bloomberg class)
+  - url: "https://markets.ft.com/data/funds/tearsheet/holdings?s=IE000ZOC2XV2:USD"
+    peer_set: India
+    # ASK Investment Funds ICAV - ASK Indian Entrepreneur Fund Institutional Share Class (Class I) USD Acc
+  - url: "https://markets.ft.com/data/funds/tearsheet/holdings?s=IE00BD3RLY95:USD"
+    peer_set: India
+    # Ashoka WhiteOak ICAV - Ashoka WhiteOak India Opportunities Fund Class A USD Accumulation
+  - url: "https://markets.ft.com/data/funds/tearsheet/holdings?s=FR0010614602:EUR"
+    peer_set: India
+    # Edmond de Rothschild India I EUR accumulating
+  - url: "https://markets.ft.com/data/funds/tearsheet/holdings?s=IE0008369930:USD"
+    peer_set: India
+    # First State Indian Subcontinent Fund Class I (Accumulation) USD  (FSSA, Irish; not the Stewart GB fund)
+  - url: "https://markets.ft.com/data/funds/tearsheet/holdings?s=LU0742534745:USD"
+    peer_set: India
+    # Fidelity Funds - India Focus Fund I-Acc-USD
+  - url: "https://markets.ft.com/data/funds/tearsheet/holdings?s=LU0164881350:USD"
+    peer_set: India
+    # HSBC Global Investment Funds - Indian Equity IC
+  - url: "https://markets.ft.com/data/funds/tearsheet/holdings?s=LU0231490953:USD"
+    peer_set: India
+    # abrdn SICAV I - Indian Equity Fund I Acc USD
 
   # ── Asia ───────────────────────────────────────────────────
   - url: "https://markets.ft.com/data/funds/tearsheet/holdings?s=LU1070051617:USD"

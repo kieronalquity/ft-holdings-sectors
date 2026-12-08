@@ -644,6 +644,13 @@ FT_TO_BBG_NAME = {
     "Nomura Funds Ireland - India Equity Fund I Share USD": "Nomura Funds Ireland-India Equity Fund I USD",
     "Stewart Investors Indian Subcontinent All Cap Fund Class B (Accumulation) GBP": "Stewart Investors Indian Sc All Cap Fd B Acc GBP",
     "UTI India Dynamic Equity USD RDR II Dis": "UTI India Dynamic Equity USD Institutional Acc",
+    "ASK Investment Funds ICAV - ASK Indian Entrepreneur Fund Institutional Share Class (Class I) USD Acc": "ASK Indian Entrepreneur Fund I USD",
+    "Ashoka WhiteOak ICAV - Ashoka WhiteOak India Opportunities Fund Class A USD Accumulation": "Ashoka WhiteOak India Opportunities A USD",
+    "Edmond de Rothschild India I EUR accumulating": "Edmond de Rothschild India I EUR",
+    "First State Indian Subcontinent Fund Class I (Accumulation) USD": "FSSA Indian Subcontinent I Acc USD",
+    "Fidelity Funds - India Focus Fund I-Acc-USD": "Fidelity Funds - India Focus I-ACC-USD",
+    "HSBC Global Investment Funds - Indian Equity IC": "HSBC GIF Indian Equity IC",
+    "abrdn SICAV I - Indian Equity Fund I Acc USD": "abrdn SICAV I - Indian Equity I Acc USD",
     # Asia
     "Alquity SICAV - Alquity Asia Fund USD Y Class": "Alquity SICAV-Alquity Asia Y USD",
     "Matthews Asia Funds - Pacific Tiger Fund I USD Acc": "Matthews Asia Fds-Pacific Tiger I Acc USD",
@@ -897,20 +904,39 @@ def get_ft_snapshots(db_path: str) -> list:
         conn.close()
 
 
+# FT relabelled the Stewart Investors GB funds as "First State ..." on the 30/11/2026 scrape, which
+# split each fund in two on the Top 10 tab. Read them back under the Stewart name (Bloomberg, config
+# and factsheets use it). Exact names only: the FSSA Irish fund "First State Indian Subcontinent Fund
+# Class I ..." is a different fund and keeps its name.
+FT_NAME_ALIASES = {
+    "First State Indian Subcontinent All Cap Fund Class B (Accumulation) GBP":
+        "Stewart Investors Indian Subcontinent All Cap Fund Class B (Accumulation) GBP",
+    "First State Asia Pacific Leaders Fund Class B (Accumulation) GBP":
+        "Stewart Investors Asia Pacific Leaders Fund Class B (Accumulation) GBP",
+    "First State Global Emerging Markets All Cap Fund Class B (Accumulation) GBP":
+        "Stewart Investors Global Emerging Markets All Cap Fund Class B (Accumulation) GBP",
+}
+
+
 def load_ft_snapshot_data(db_path: str, snapshot_id: int, peer_set: str = "") -> pd.DataFrame:
-    """Load FT scraped data for a given snapshot, optionally filtered by peer_set."""
+    """Load FT scraped data for a given snapshot, optionally filtered by peer_set.
+    Fund names pass through FT_NAME_ALIASES."""
     conn = sqlite3.connect(db_path)
     try:
         if peer_set:
-            return pd.read_sql_query(
+            df = pd.read_sql_query(
                 "SELECT fund_name, category, name, percentage, date_of_data, is_alquity "
                 "FROM ft_snapshot_data WHERE snapshot_id=? AND peer_set=?",
                 conn, params=(snapshot_id, peer_set),
             )
-        return pd.read_sql_query(
-            "SELECT fund_name, category, name, percentage, date_of_data, is_alquity "
-            "FROM ft_snapshot_data WHERE snapshot_id=?",
-            conn, params=(snapshot_id,),
-        )
+        else:
+            df = pd.read_sql_query(
+                "SELECT fund_name, category, name, percentage, date_of_data, is_alquity "
+                "FROM ft_snapshot_data WHERE snapshot_id=?",
+                conn, params=(snapshot_id,),
+            )
+        if not df.empty:
+            df["fund_name"] = df["fund_name"].replace(FT_NAME_ALIASES)
+        return df
     finally:
         conn.close()
