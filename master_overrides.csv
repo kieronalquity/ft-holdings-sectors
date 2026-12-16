@@ -240,3 +240,88 @@ WLCO IN Equity,WELSPUN CORP LTD,Materials,Metals & Mining,IN,high,claude-web (Op
 YATHARTH IN Equity,YATHARTH HOSPITAL,Health Care,Health Care Providers & Services,IN,high,claude-knowledge,2026-11-30,,
 ZEN IN Equity,ZEN TECHNOLOGIES,Industrials,Aerospace & Defense,IN,high,claude-knowledge,2026-11-30,,
 ZOTA IN Equity,ZOTA HEALTH CARE,Consumer Staples,Consumer Staples Distribution & Retail,IN,med,claude-knowledge,2026-11-30,,
+JPL IN Equity,JIO PLATFORMS LTD,Communication Services,Diversified Telecommunication Services,IN,medium,claude-web (OpenFIGI + search),2026-12-15,,new listing
+BQDC EY Equity,BANQUE DU CAIRE SAE,Financials,Banks,EG,high,claude-web (OpenFIGI + search),2026-12-15,,new listing
+PTCIL IN Equity,PTC INDUSTRIES LTD,Industrials,Aerospace & Defense,IN,high,claude-web (OpenFIGI + search),2026-12-15,,
+1888 HK Equity,KINGBOARD LAMINATES,Information Technology,Electronic Equipment Instruments & Components,CN,high,claude-web (OpenFIGI + search),2026-12-15,,
+ABCAPITA IN Equity,ADITYA BIRLA CAPITAL,Financials,Diversified Financial Services,IN,high,claude-web (OpenFIGI + search),2026-12-15,,
+GCASH PM Equity,MYNT INC (GCASH),Financials,Financial Services,PH,medium,claude-web (OpenFIGI + search),2026-12-15,,new listing
+2276 HK Equity,SHANGHAI CONANT OPTICAL-H,Health Care,Health Care Equipment & Supplies,CN,medium,claude-web (OpenFIGI + search),2026-12-15,,new listing
+002158 CH Equity,SHANGHAI HANBELL PRECISE-A,Industrials,Machinery,CN,high,claude-web (OpenFIGI + search),2026-12-15,,
+APR IN Equity,APAR INDUSTRIES LTD,Industrials,Electrical Equipment,IN,high,claude-web (OpenFIGI + search),2026-12-15,,
+DLO US Equity,DLOCAL LTD,Financials,Financial Services,UY,high,claude-web (OpenFIGI + search),2026-12-15,,
+UOB SP Equity,UNITED OVERSEAS BANK,Financials,Banks,SG,high,claude-web (OpenFIGI + search),2026-12-15,,
+HALN EY Equity,MNT-HALAN (MNT TECH HOLDING),Financials,Consumer Finance,EG,medium,claude-web (OpenFIGI + search),2026-12-15,,new listing
+6285 TT Equity,WNC CORP,Information Technology,Communications Equipment,TW,high,claude-web (OpenFIGI + search),2026-12-15,,
+JNPR IN Equity,JUNIPER GREEN ENERGY,Utilities,Independent Power and Renewable Electricity Producers,IN,medium,claude-web (OpenFIGI + search),2026-12-15,,new listing
+3296 HK Equity,HUAQIN CO LTD-H,Information Technology,Electronic Equipment Instruments & Components,CN,medium,claude-web (OpenFIGI + search),2026-12-15,,new listing
+SAGILITY IN Equity,SAGILITY LTD,Health Care,Health Care Providers & Services,IN,medium,claude-web (OpenFIGI + search),2026-12-15,,healthcare BPO
+ZETWERK IN Equity,ZETWERK MANUFACTURING,Industrials,Machinery,IN,medium,claude-web (OpenFIGI + search),2026-12-15,,new listing
+BONFIG IN Equity,BONFIGLIOLI TRANSMISSIONS,Industrials,Machinery,IN,medium,claude-web (OpenFIGI + search),2026-12-15,,new listing
+SHRIPIST IN Equity,SPR AUTO TECHNOLOGIES (SHRIRAM PISTONS),Consumer Discretionary,Automobile Components,IN,high,claude-web (OpenFIGI + search),2026-12-15,,renamed
+HCP IN Equity,HINDUSTAN COPPER LTD,Materials,Metals & Mining,IN,high,claude-web (OpenFIGI + search),2026-12-15,,
+TONBO IN Equity,TONBO IMAGING INDIA,Industrials,Aerospace & Defense,IN,medium,claude-web (OpenFIGI + search),2026-12-15,,new listing
+AGARWALE IN Equity,DR AGARWAL'S HEALTH CARE,Health Care,Health Care Providers & Services,IN,high,claude-web (OpenFIGI + search),2026-12-15,,
+011780 KS Equity,KUMHO PETROCHEMICAL,Materials,Chemicals,KR,high,claude-web (OpenFIGI + search),2026-12-15,,
+SE US Equity,SEA LTD-ADR,Consumer Discretionary,Broadline Retail,SG,high,claude-web (OpenFIGI + search),2026-12-16,,
+YMM US Equity,FULL TRUCK ALLIANCE-ADR,Industrials,Ground Transportation,CN,high,claude-web (OpenFIGI + search),2026-12-16,,
+VIST US Equity,VISTA ENERGY-ADR,Energy,Oil Gas & Consumable Fuels,AR,high,claude-web (OpenFIGI + search),2026-12-16,,
+KSPI US Equity,KASPI.KZ-ADR,Financials,Financial Services,KZ,medium,claude-web (OpenFIGI + search),2026-12-16,,
+GGAL US Equity,GRUPO FIN GALICIA-ADR,Financials,Banks,AR,high,claude-web (OpenFIGI + search),2026-12-16,,
+ATAT US Equity,ATOUR LIFESTYLE-ADR,Consumer Discretionary,Hotels Restaurants & Leisure,CN,high,claude-web (OpenFIGI + search),2026-12-16,,
+DIDIY US Equity,DIDI GLOBAL-ADR,Industrials,Ground Transportation,CN,high,claude-web (OpenFIGI + search),2026-12-16,,
+UZNF LI Equity,UZ NATIONAL INVESTMENT FUND-GDR,Financials,Capital Markets,UZ,medium,claude-web (OpenFIGI + search),2026-12-16,,holding company of Uzbek state assets
+CIB US Equity,GRUPO CIBEST-ADR,Financials,Banks,CO,high,claude-web (OpenFIGI + search),2026-12-16,,
+SZKMY US Equity,SUZUKI MOTOR-ADR,Consumer Discretionary,Automobiles,JP,high,claude-web (OpenFIGI + search),2026-12-16,,
+YPF US Equity,YPF SA-ADR,Energy,Oil Gas & Consumable Fuels,AR,high,claude-web (OpenFIGI + search),2026-12-16,,
+BSAC US Equity,BANCO SANTANDER CHILE-ADR,Financials,Banks,CL,high,claude-web (OpenFIGI + search),2026-12-16,,
+LOMA US Equity,LOMA NEGRA-ADR,Materials,Construction Materials,AR,high,claude-web (OpenFIGI + search),2026-12-16,,
+TEO US Equity,TELECOM ARGENTINA-ADR,Communication Services,Diversified Telecommunication Services,AR,high,claude-web (OpenFIGI + search),2026-12-16,,
+TX US Equity,TERNIUM-ADR,Materials,Metals & Mining,MX,medium,claude-web (OpenFIGI + search),2026-12-16,,Lux-domiciled - Mexico/Argentina ops
+BMA US Equity,BANCO MACRO-ADR,Financials,Banks,AR,high,claude-web (OpenFIGI + search),2026-12-16,,
+SUPV US Equity,GRUPO SUPERVIELLE-ADR,Financials,Banks,AR,high,claude-web (OpenFIGI + search),2026-12-16,,
+HUYA US Equity,HUYA INC-ADR,Communication Services,Entertainment,CN,high,claude-web (OpenFIGI + search),2026-12-16,,
+WB US Equity,WEIBO CORP-ADR,Communication Services,Interactive Media & Services,CN,high,claude-web (OpenFIGI + search),2026-12-16,,
+MOMO US Equity,HELLO GROUP-ADR,Communication Services,Interactive Media & Services,CN,high,claude-web (OpenFIGI + search),2026-12-16,,
+IQ US Equity,IQIYI INC-ADR,Communication Services,Entertainment,CN,high,claude-web (OpenFIGI + search),2026-12-16,,
+VNET US Equity,VNET GROUP-ADR,Information Technology,IT Services,CN,high,claude-web (OpenFIGI + search),2026-12-16,,
+AIRAY KZ Equity,AIR ASTANA,Industrials,Passenger Airlines,KZ,low,claude-web (OpenFIGI + search),2026-12-16,,not found on OpenFIGI - inferred from ticker
+EMBASSY IN Equity,EMBASSY OFFICE PARKS REIT,Real Estate,Office REITs,IN,high,claude-web (OpenFIGI + search),2026-12-16,,
+INDIGRID IN Equity,INDIGRID INFRASTRUCTURE TRUST,Utilities,Electric Utilities,IN,high,claude-web (OpenFIGI + search),2026-12-16,,InvIT
+NXST IN Equity,NEXUS SELECT TRUST,Real Estate,Retail REITs,IN,high,claude-web (OpenFIGI + search),2026-12-16,,
+MINDSPCE IN Equity,MINDSPACE BUSINESS PARKS REIT,Real Estate,Office REITs,IN,high,claude-web (OpenFIGI + search),2026-12-16,,
+006405 KS Equity,SAMSUNG SDI-PREF,Information Technology,Electronic Equipment Instruments & Components,KR,high,claude-web (OpenFIGI + search),2026-12-16,,
+051915 KS Equity,LG CHEM-PREF,Materials,Chemicals,KR,high,claude-web (OpenFIGI + search),2026-12-16,,
+RMD AU Equity,RESMED INC-CDI,Health Care,Health Care Equipment & Supplies,US,high,claude-web (OpenFIGI + search),2026-12-16,,
+GOAU4 BZ Equity,METALURGICA GERDAU-PREF,Materials,Metals & Mining,BR,high,claude-web (OpenFIGI + search),2026-12-16,,
+USIM5 BZ Equity,USIMINAS-PREF A,Materials,Metals & Mining,BR,high,claude-web (OpenFIGI + search),2026-12-16,,
+EKGYO TI Equity,EMLAK KONUT REIT,Real Estate,Diversified REITs,TR,high,claude-web (OpenFIGI + search),2026-12-16,,
+GRT SJ Equity,GROWTHPOINT PROPERTIES,Real Estate,Diversified REITs,ZA,high,claude-web (OpenFIGI + search),2026-12-16,,
+TAEE11 BZ Equity,TAESA-UNIT,Utilities,Electric Utilities,BR,high,claude-web (OpenFIGI + search),2026-12-16,,
+RENT4 BZ Equity,LOCALIZA-PREF,Industrials,Ground Transportation,BR,high,claude-web (OpenFIGI + search),2026-12-16,,
+KBANK TB Equity,KASIKORNBANK,Financials,Banks,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for KBANK/F
+CPN TB Equity,CENTRAL PATTANA,Real Estate,Real Estate Management & Development,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for CPN/F
+BDMS TB Equity,BANGKOK DUSIT MEDICAL,Health Care,Health Care Providers & Services,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for BDMS/F
+PTTEP TB Equity,PTT EXPLOR & PROD,Energy,Oil Gas & Consumable Fuels,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for PTTEP/F
+THAI TB Equity,THAI AIRWAYS INTL,Industrials,Passenger Airlines,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for THAI/F
+TOP TB Equity,THAI OIL,Energy,Oil Gas & Consumable Fuels,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for TOP/F
+TTB TB Equity,TMBTHANACHART BANK,Financials,Banks,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for TTB/F
+MINT TB Equity,MINOR INTERNATIONAL,Consumer Discretionary,Hotels Restaurants & Leisure,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for MINT/F
+KTC TB Equity,KRUNGTHAI CARD,Financials,Consumer Finance,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for KTC/F
+SCB TB Equity,SCB X,Financials,Banks,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for SCB/F
+BBL TB Equity,BANGKOK BANK,Financials,Banks,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for BBL/F
+IVL TB Equity,INDORAMA VENTURES,Materials,Chemicals,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for IVL/F
+KTB TB Equity,KRUNG THAI BANK,Financials,Banks,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for KTB/F
+BCP TB Equity,BANGCHAK CORP,Energy,Oil Gas & Consumable Fuels,TH,high,claude-web (OpenFIGI + search),2026-12-16,,local line for BCP-R NVDR
+NLBR SV Equity,NOVA LJUBLJANSKA BANKA,Financials,Banks,SI,high,claude-web (OpenFIGI + search),2026-12-16,,local line for NLB LI GDR
+KZAP KZ Equity,KAZATOMPROM,Energy,Oil Gas & Consumable Fuels,KZ,high,claude-web (OpenFIGI + search),2026-12-16,,local line for KAP LI GDR
+HSBK KZ Equity,HALYK BANK,Financials,Banks,KZ,high,claude-web (OpenFIGI + search),2026-12-16,,local line for HSBK LI GDR
+FIDUSAC ID Equity,FIDELITY USD MONEY MARKET FUND,Cash,Money Market Fund,,high,claude-web (OpenFIGI + search),2026-12-16,,treated as cash
+STUSDAM ID Equity,INVESCO USD LIQUIDITY FUND,Cash,Money Market Fund,,high,claude-web (OpenFIGI + search),2026-12-16,,treated as cash
+SSGPAUS ID Equity,STATE STREET USD LIQUIDITY FUND,Cash,Money Market Fund,,high,claude-web (OpenFIGI + search),2026-12-16,,treated as cash
+NORTUSD ID Equity,NORTHERN TRUST USD LIQUIDITY FUND,Cash,Money Market Fund,,high,claude-web (OpenFIGI + search),2026-12-16,,treated as cash
+FDHRMST ID Equity,FEDERATED HERMES SHORT-TERM USD,Cash,Money Market Fund,,high,claude-web (OpenFIGI + search),2026-12-16,,treated as cash
+HSBUSHI ID Equity,HSBC USD LIQUIDITY FUND,Cash,Money Market Fund,,high,claude-web (OpenFIGI + search),2026-12-16,,treated as cash
+GSUSLQI ID Equity,GS USD LIQUID RESERVES,Cash,Money Market Fund,,high,claude-web (OpenFIGI + search),2026-12-16,,treated as cash
+SIGEMSI LX Equity,SCHRODER ISF GLOBAL EM SMALLER COS,Fund,Equity Fund,,high,claude-web (OpenFIGI + search),2026-12-16,,fund-of-fund line - excluded from stock breakdowns
+SISFMEI LX Equity,SCHRODER ISF FRONTIER MARKETS,Fund,Equity Fund,,high,claude-web (OpenFIGI + search),2026-12-16,,fund-of-fund line - excluded from stock breakdowns

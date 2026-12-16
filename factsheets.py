@@ -225,7 +225,8 @@ def parse_veritas(doc):
     return dict(as_of=as_of, top10=top, countries=cty, sectors=sec, taxonomy=dict(countries="country", sectors="GICS"))
 
 
-GEM_SECTORS = ["Energy", "Basic Materials", "Industrials", "Banks", "Non Bank Financials", "Real Estate", "Technology",
+GEM_SECTORS = ["Energy", "Basic Materials", "Industrials", "Banks", "Non Bank Financials", "Financial Services",
+               "Real Estate", "Technology",
                "Internet & Cloud", "Telecom", "Consumer Durables", "Consumer Non-durables", "Healthcare Services",
                "Utilities", "Cash"]
 

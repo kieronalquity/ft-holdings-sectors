@@ -197,6 +197,10 @@ def ingest_bloomberg_excel(file_path: str, db_path: str, replace: bool = False,
                 fund_holdings, applied = reference_data.map_holdings(fund_holdings, adr_map, adr_undl, known)
                 mappings += [(pr["fund_name"], *a) for a in applied]
                 for h in fund_holdings:
+                    # money-market funds ('FIDUSAC ID Equity') and fund-of-fund lines carry an Equity
+                    # ticker; an override with sector Cash/Fund keeps them out of the stock breakdowns
+                    if overrides.get(h["ticker"], {}).get("gics_sector") in reference_data.NON_STOCK_SECTORS:
+                        h["is_cash"] = 1
                     if h.get("orig_ticker"):
                         h["exchange_code"] = _extract_exchange_code(h["ticker"])
                         h["country_derived"] = get_country_from_exchange(h["exchange_code"])

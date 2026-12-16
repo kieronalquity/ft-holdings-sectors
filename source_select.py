@@ -121,7 +121,8 @@ _ALIAS = {"tsmc": "taiwan semiconductor", "hkex": "hong kong exchanges", "catl":
 def names_match(a: str, b: str) -> bool:
     """Bloomberg short names are truncated ('SAMSUNG ELECTRON', 'DELTA ELEC'), so a key that is a
     prefix of the other (5+ chars) counts as the same company."""
-    ka, kb = name_key(a), name_key(b)
+    # spaces dropped so 'V-Mart' ('v mart') meets Bloomberg's 'VMART'
+    ka, kb = name_key(a).replace(" ", ""), name_key(b).replace(" ", "")
     if ka == kb:
         return True
     short, long_ = (ka, kb) if len(ka) <= len(kb) else (kb, ka)
@@ -185,7 +186,8 @@ def assess(c: Candidate, prev_rows: list | None = None) -> None:
         c.complete_reason = f"{n} names" + ("" if c.complete else f" (expected {expected})")
     else:
         total = sum(p for _, p in rows)
-        combined = [n for n, _ in rows if n in COMBINED_COUNTRY_LABELS] if c.block == "Countries" else []
+        # a grouped label at 0% (e.g. GemAsia's "Pakistan & Sri Lanka 0.0%") hides nothing
+        combined = [n for n, p in rows if n in COMBINED_COUNTRY_LABELS and p] if c.block == "Countries" else []
         ok_sum = SUM_LOW <= total <= SUM_HIGH
         ok_rows = len(rows) >= MIN_ROWS
         c.complete = ok_sum and ok_rows and not combined
@@ -357,11 +359,14 @@ def select(fund: str, block: str, cands: list, snapshot_date: str, accept_stale:
         return Selection(fund, block, None, "no candidates from any source", ["no_candidates"], cands)
     is_alq = any(c.is_alquity for c in cands)
     pool = [c for c in cands if c.valid]
-    if block == "Top 10" and any(c.source == "ft" for c in pool):
+    fresh_ft = [c for c in pool if c.source == "ft"
+                and not (c.as_of and snapshot_date and _months_between(c.as_of, snapshot_date) > STALE_SUPPRESS_MONTHS)]
+    if block == "Top 10" and fresh_ft:
         # Top 10 always comes from FT when FT has it (Alquity included): Bloomberg holdings can miss
         # lines (Nov 2026: the template's security-type filter dropped HDFC Bank's ADR) and factsheets
-        # lag. Other sources are only used when FT has nothing for the fund.
-        pool = [c for c in pool if c.source == "ft"]
+        # lag. Other sources are only used when FT has nothing for the fund, or when FT's own data
+        # is too old to show (Dec 2026: FT's GemAsia top 10 frozen at Jan 2025).
+        pool = fresh_ft
     elif is_alq and any(c.source == "internal" for c in pool):
         pool = [c for c in pool if c.source == "internal"]
     for c in cands:

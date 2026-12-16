@@ -25,6 +25,9 @@ OVERRIDES_CSV = HERE / "master_overrides.csv"
 OVERRIDE_FIELDS = ["ticker", "short_name", "gics_sector", "gics_industry", "country",
                    "confidence", "source", "filled_on", "verified_on", "note"]
 
+# override sectors meaning "not a stock": the holding is counted as cash/other, not in breakdowns
+NON_STOCK_SECTORS = ("Cash", "Fund")
+
 _CONNECT_RE = re.compile(r"^(\S+) C[12] Equity$")
 _THAI_RE = re.compile(r"^(\S+)/[FR] TB Equity$")
 

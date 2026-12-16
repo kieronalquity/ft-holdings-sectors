@@ -111,6 +111,12 @@ COUNTRY_CODE_TO_NAME = {
     "US": "United States",
     "VN": "Vietnam",
     "ZA": "South Africa",
+    "GE": "Georgia",
+    "PG": "Papua New Guinea",
+    "SI": "Slovenia",
+    "UA": "Ukraine",
+    "UY": "Uruguay",
+    "UZ": "Uzbekistan",
 }
 
 
